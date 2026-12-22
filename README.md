@@ -6,7 +6,7 @@ It is a cloud extension of a homelab, and it exists to teach: this repository is
 
 > ### Start with the wiki
 >
->  **Testing the Merger Conflict** Every lesson, flowchart, exercise and decision (including the ones that were wrong the first time) is written there; this repository is the environment those lessons use.
+>  **Testing** Every lesson, flowchart, exercise and decision (including the ones that were wrong the first time) is written there; this repository is the environment those lessons use.
 >
 > - **[Wii home](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki)**: the map of everything.
 > - **[Start here if you are new](https://github.com/ChiefGyk3D/Clouds-Against-Humanity/wiki/Start-Here-If-You-Are-New)**: cloud, Terraform and zero trust from zero.
